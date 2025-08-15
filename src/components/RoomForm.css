@@ -1,0 +1,38 @@
+.room-form {
+  margin: 40px auto; /* centers horizontally */
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  text-align: center;
+}
+
+.room-form h2 {
+  margin-top: 0;
+  color: #0077b6;
+}
+
+.room-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.room-form input, 
+.room-form button {
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.room-form button {
+  background: #0077b6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.room-form button:hover {
+  background: #005f86;
+}
